@@ -1,19 +1,23 @@
-# Getting Started
-Install the dependencies and run the project
-```
-npm install
-npm start
-```
+# Chrome Extension Project
 
-Head over to https://vitejs.dev/ to learn more about configuring vite
-## About Scrimba
+A custom Google Chrome extension built as part of my frontend development learning journey, focusing on core JavaScript, DOM manipulation, and browser API integration.
 
-At Scrimba our goal is to create the best possible coding school at the cost of a gym membership! 💜
-If we succeed with this, it will give anyone who wants to become a software developer a realistic shot at succeeding, regardless of where they live and the size of their wallets 🎉
-The Fullstack Developer Path aims to teach you everything you need to become a Junior Developer, or you could take a deep-dive with one of our advanced courses 🚀
+## 🚀 Features
+* **Live Toolbar Access:** Quickly launch the extension popup directly from the Chrome toolbar.
+* **Custom Styling:** Clean, personalized user interface designed with modern CSS.
+* **Persistent Actions:** Interactive elements driven by vanilla JavaScript logic.
 
-- [Our courses](https://scrimba.com/courses)
-- [The Frontend Career Path](https://scrimba.com/fullstack-path-c0fullstack)
-- [Become a Scrimba Pro member](https://scrimba.com/pricing)
+## 🛠️ Built With
+* HTML5
+* CSS3
+* JavaScript (ES6+)
+* Chrome Extension API (Manifest V3)
 
-Happy Coding!
+## 📦 How to Install and Run Locally
+
+To run this extension in your own Google Chrome browser, follow these steps:
+
+### 1. Clone or Download the Repository
+If you have Git installed, clone this repository to your local machine:
+```bash
+git clone [https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git](https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git)
